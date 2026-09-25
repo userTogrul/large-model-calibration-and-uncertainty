@@ -6,11 +6,11 @@
 [![last commit](https://img.shields.io/github/last-commit/userTogrul/large-model-calibration-and-uncertainty?color=green)](https://img.shields.io/github/last-commit/userTogrul/large-model-calibration-and-uncertainty?color=green)
 [![Paper: arXiv](https://img.shields.io/badge/Paper-arXiv-%23B31B1B)](https://arxiv.org/abs/2504.18346)
 
-This reposity contains review list and source code for various methods for quantification of uncertainty and calibration in large language models.
+This repository contains review list and source code for various methods for quantification of uncertainty and calibration in large language models.
 
 ## Setup
 
-Please download and install conda for python environment, and setup necessessary libraries:
+Please download and install conda for python environment, and setup necessesary libraries:
 
     conda create -n large-model-calibration-and-uncertainty python=3.10
     conda activate large-model-calibration-and-uncertainty
@@ -44,7 +44,7 @@ For **deepseek-r1**:
 
 ## Literature review list
 
-### Uncertanty Quantification
+### Uncertainty Quantification
 
 #### Sampling-based
 

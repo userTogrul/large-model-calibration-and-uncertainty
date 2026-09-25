@@ -1,7 +1,7 @@
 """
 Diagnostic analysis: when does each confidence signal succeed and fail?
 
-Two failure modes motivated by the rebuttal (Reviewer Gnde Q1, Reviewer 6rtY Q2):
+Two failure modes motivated by the rebuttal:
 
   (A) Consistent hallucination
       The model agrees with itself across N sampled responses (freq is HIGH),
